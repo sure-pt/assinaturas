@@ -23,7 +23,7 @@ agents = [
   ('retrato-relogio-fundo-laranja.png',  'diogo-sousa',       'Diogo Sousa',       'Consultor Imobiliário',  '+351 914 311 287', 'diogo.sousa@sure-pt.com',       0.10, 0.72),
   ('IMG_0014-retrato-olheiras-suavizadas.png', 'andre-silva',       'André Silva',       'Consultor Imobiliário',  '+351 939 531 835', 'andre.silva@sure-pt.com',       0.19, 0.72),
   ('retrato-fundo-laranja-enquadramento-alargado.png', 'elisabete-martins', 'Elisabete Martins', 'Consultora Imobiliária', '+351 912 427 449', 'elisabete.martins@sure-pt.com', 0.16, 0.72),
-  ('retrato-fato-bege-fundo-laranja.png',  'rui-rebelo',        'Rui Rebelo',        'Consultor Imobiliário',  '+351 919 373 327', 'rui.rebelo@sure-pt.com',        0.16, 0.72),
+  ('retrato-fato-bege-fundo-laranja.png',  'rui-rebelo',        'Rui Rebelo',        'Consultor Imobiliário',  '+351 919 373 727', 'rui.rebelo@sure-pt.com',        0.16, 0.72),
   ('retrato-blazer-cinzento-fundo-laranja.png', 'nuno-oliveira',     'Nuno Oliveira',     'Consultor Imobiliário',  '+351 932 022 674', 'nuno.oliveira@sure-pt.com',     0.11, 0.72),
   ('retrato-camisa-branca-fundo-laranja.png',  'gardiana-rodrigues','Gardiana Rodrigues','Consultora Imobiliária', '+351 933 636 000', 'gardiana.rodrigues@sure-pt.com',0.10, 0.95),
 ]
